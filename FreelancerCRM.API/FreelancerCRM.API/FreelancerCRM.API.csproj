@@ -7,14 +7,22 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.15" />
+    <Compile Remove="Areas\PublicArea\Data\**" />
+    <Compile Remove="Areas\PublicArea\Models\**" />
+    <Compile Remove="Areas\PublicArea\Views\**" />
+    <Content Remove="Areas\PublicArea\Data\**" />
+    <Content Remove="Areas\PublicArea\Models\**" />
+    <Content Remove="Areas\PublicArea\Views\**" />
+    <EmbeddedResource Remove="Areas\PublicArea\Data\**" />
+    <EmbeddedResource Remove="Areas\PublicArea\Models\**" />
+    <EmbeddedResource Remove="Areas\PublicArea\Views\**" />
+    <None Remove="Areas\PublicArea\Data\**" />
+    <None Remove="Areas\PublicArea\Models\**" />
+    <None Remove="Areas\PublicArea\Views\**" />
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Areas\PublicArea\Controllers\" />
-    <Folder Include="Areas\PublicArea\Data\" />
-    <Folder Include="Areas\PublicArea\Models\" />
-    <Folder Include="Areas\PublicArea\Views\" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.15" />
   </ItemGroup>
 
 </Project>
