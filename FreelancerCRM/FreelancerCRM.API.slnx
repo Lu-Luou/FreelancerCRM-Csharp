@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FreelancerCRM.API/FreelancerCRM.API.csproj" />
+  <Project Path="FreelancerCRM.WebBlazor/FreelancerCRM.WebBlazor.csproj" Id="44300878-cffd-4255-9f47-0480b2827dcf" />
+</Solution>
