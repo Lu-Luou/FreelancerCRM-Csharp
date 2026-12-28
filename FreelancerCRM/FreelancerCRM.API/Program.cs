@@ -1,7 +1,7 @@
-using Microsoft.OpenApi;
-using FreelancerCRM.API.Data;
-using Microsoft.AspNetCore.Identity;
+using FreelancerCRM.DataAccess;
+using FreelancerCRM.Model.Identity;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.OpenApi;
 
 namespace FreelancerCRM.API
 {
@@ -13,8 +13,6 @@ namespace FreelancerCRM.API
             var connectionString = builder.Configuration.GetConnectionString("AppDbContext") ?? throw new InvalidOperationException("Connection string 'AppDbContext' not found.");
 
             builder.Services.AddDbContext<AppDbContext>(options => options.UseSqlServer(connectionString));
-
-            builder.Services.AddDefaultIdentity<ApplicationUser>(options => options.SignIn.RequireConfirmedAccount = true).AddEntityFrameworkStores<AppDbContext>();
 
             // Add services to the container.
 
