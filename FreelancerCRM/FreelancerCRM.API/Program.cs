@@ -1,7 +1,7 @@
 using FreelancerCRM.DataAccess;
-using FreelancerCRM.Model.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.OpenApi;
+using System.Diagnostics;
 
 namespace FreelancerCRM.API
 {
@@ -37,6 +37,13 @@ namespace FreelancerCRM.API
                 app.UseSwaggerUI(c =>
                 {
                     c.SwaggerEndpoint("/swagger/v1/swagger.json", "FreelancerCRM.API v1");
+                });
+
+                var ApiPanel = "https://localhost:7132/swagger";
+                Process.Start(new ProcessStartInfo
+                {
+                    FileName = ApiPanel,
+                    UseShellExecute = true
                 });
             }
 
