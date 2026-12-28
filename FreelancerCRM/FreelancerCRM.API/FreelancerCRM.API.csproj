@@ -43,4 +43,8 @@
     <Folder Include="Areas\Identity\" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\FreelancerCRM.Service\FreelancerCRM.Service.csproj" />
+  </ItemGroup>
+
 </Project>

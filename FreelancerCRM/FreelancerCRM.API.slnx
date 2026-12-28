@@ -1,4 +1,8 @@
 <Solution>
   <Project Path="FreelancerCRM.API/FreelancerCRM.API.csproj" />
+  <Project Path="FreelancerCRM.DataAccess/FreelancerCRM.DataAccess.csproj" Id="821872b5-6b4d-446e-8339-ce5ed030d342" />
+  <Project Path="FreelancerCRM.Model/FreelancerCRM.Model.csproj" Id="0c6dd8f6-47dc-4343-8fe6-58e762b4d476" />
+  <Project Path="FreelancerCRM.Service/FreelancerCRM.Service.csproj" Id="460d5125-952b-4ee5-b282-619467166392" />
+  <Project Path="FreelancerCRM.Utility/FreelancerCRM.Utility.csproj" Id="a9483f59-1fa5-4719-b860-692f7bc4a408" />
   <Project Path="FreelancerCRM.WebBlazor/FreelancerCRM.WebBlazor.csproj" Id="44300878-cffd-4255-9f47-0480b2827dcf" />
 </Solution>
