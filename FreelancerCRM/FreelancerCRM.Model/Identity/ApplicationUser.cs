@@ -1,5 +1,5 @@
 using Microsoft.AspNetCore.Identity;
-namespace FreelancerCRM.API.Data;
+namespace FreelancerCRM.Model.Identity;
 // Add profile data for application users by adding properties to the ApplicationUser class
 public class ApplicationUser : IdentityUser
 {
