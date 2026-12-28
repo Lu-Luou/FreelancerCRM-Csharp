@@ -8,6 +8,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\FreelancerCRM.Utility\FreelancerCRM.Utility.csproj" />
+	<PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="10.0.16" />
   </ItemGroup>
 
 </Project>
